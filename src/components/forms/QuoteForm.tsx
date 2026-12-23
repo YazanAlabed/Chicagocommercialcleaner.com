@@ -104,7 +104,7 @@ export default function QuoteForm() {
           Thank You!
         </h3>
         <p className="text-[#64748B]">
-          We've received your quote request and will get back to you within 1
+          We&apos;ve received your quote request and will get back to you within 1
           business hour.
         </p>
       </div>
@@ -182,7 +182,7 @@ export default function QuoteForm() {
       </div>
 
       <p className="text-sm text-[#64748B] text-center md:text-left">
-        By submitting this form, you agree to our privacy policy. We'll never
+        By submitting this form, you agree to our privacy policy. We&apos;ll never
         share your information.
       </p>
     </form>

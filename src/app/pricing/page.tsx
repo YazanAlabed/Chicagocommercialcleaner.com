@@ -1,9 +1,11 @@
+import Calculator from "./Calculator"
 import { Metadata } from 'next';
 import Link from 'next/link';
 import Container from '@/components/ui/Container';
 import Button from '@/components/ui/Button';
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://chicagocommercialcleaner.com/pricing/" },
   title: 'Pricing | Chicago Commercial Cleaner',
   description:
     'Commercial cleaning pricing in Chicago. $0.15-$0.45/sq ft. Get a free, customized quote for your business.',
@@ -26,6 +28,7 @@ export default function PricingPage() {
           </div>
         </Container>
       </section>
+      <Calculator />
 
       {/* Pricing Table */}
       <section className="py-16">

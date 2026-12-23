@@ -3,6 +3,7 @@ import Container from '@/components/ui/Container';
 import { Star } from 'lucide-react';
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://chicagocommercialcleaner.com/reviews/" },
   title: 'Reviews | Chicago Commercial Cleaner',
   description:
     'See what Chicago businesses say about our commercial cleaning services. 5-star rated and trusted.',
@@ -87,7 +88,7 @@ export default function ReviewsPage() {
                       />
                     ))}
                   </div>
-                  <p className="text-[#64748B] mb-4">"{review.text}""</p>
+                  <p className="text-[#64748B] mb-4">&quot;{review.text}&quot;</p>
                   <div>
                     <p className="font-semibold text-[#164E63]">{review.name}</p>
                     <p className="text-sm text-[#64748B]">

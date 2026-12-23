@@ -3,6 +3,7 @@ import Container from '@/components/ui/Container';
 import { Phone, Mail, MapPin, Clock } from 'lucide-react';
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://chicagocommercialcleaner.com/contact/" },
   title: 'Contact Us | Chicago Commercial Cleaner',
   description:
     'Get in touch with Chicago Commercial Cleaner. Phone, email, or visit us. Free quotes available.',
@@ -19,7 +20,7 @@ export default function ContactPage() {
               Contact Us
             </h1>
             <p className="text-lg text-[#64748B]">
-              Have questions? We'd love to hear from you. Get in touch and we'll
+              Have questions? We&apos;d love to hear from you. Get in touch and we&apos;ll
               respond as soon as possible.
             </p>
           </div>

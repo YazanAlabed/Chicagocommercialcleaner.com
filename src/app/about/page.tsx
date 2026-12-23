@@ -3,6 +3,7 @@ import Container from '@/components/ui/Container';
 import { Shield, BadgeCheck, Clock, Leaf } from 'lucide-react';
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://chicagocommercialcleaner.com/about/" },
   title: 'About Us | Chicago Commercial Cleaner',
   description:
     'Chicago Commercial Cleaner provides professional commercial cleaning services. Licensed, bonded, insured & eco-friendly.',
@@ -38,8 +39,8 @@ export default function AboutPage() {
                 can rely on.
               </p>
               <p className="mb-4">
-                We understand that a clean workplace isn't just about appearance
-                — it's about creating a healthy environment where your employees
+                We understand that a clean workplace isn&apos;t just about appearance
+                — it&apos;s about creating a healthy environment where your employees
                 can thrive and your business can succeed.
               </p>
               <p>

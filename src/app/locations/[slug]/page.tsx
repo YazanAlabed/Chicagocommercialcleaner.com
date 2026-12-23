@@ -30,6 +30,7 @@ export async function generateMetadata({
   }
 
   return {
+    alternates: { canonical: `https://chicagocommercialcleaner.com/locations/${slug}/` },
     title: `${location.frontmatter.title} | Chicago Commercial Cleaner`,
     description: location.frontmatter.description,
   };

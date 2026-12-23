@@ -58,11 +58,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: 0.7,
   }));
 
-  return [
+  const pages: MetadataRoute.Sitemap = [
     ...staticPages,
     ...servicePages,
     ...blogUrls,
     ...locationUrls,
     ...industryUrls,
   ];
+  return pages.map(entry => ({ ...entry, url: entry.url.endsWith('/') ? entry.url : entry.url + '/' }));
 }

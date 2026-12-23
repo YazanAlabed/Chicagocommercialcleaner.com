@@ -4,6 +4,7 @@ import Container from '@/components/ui/Container';
 import { Shield, BadgeCheck, Clock, Leaf } from 'lucide-react';
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://chicagocommercialcleaner.com/get-a-quote/" },
   title: 'Get a Free Quote | Chicago Commercial Cleaner',
   description:
     'Get a free, no-obligation quote for commercial cleaning services in Chicago. Licensed, bonded, insured & eco-friendly. Response within 1 hour.',

@@ -5,6 +5,7 @@ import { SERVICES } from '@/lib/constants';
 import { Building2, ArrowRight } from 'lucide-react';
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://chicagocommercialcleaner.com/industries/" },
   title: 'Industries We Serve | Chicago Commercial Cleaner',
   description:
     'Specialized commercial cleaning services for offices, medical facilities, restaurants, warehouses, and more industries in Chicago.',

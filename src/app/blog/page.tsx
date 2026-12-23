@@ -4,6 +4,7 @@ import Container from '@/components/ui/Container';
 import { getAllBlogPosts } from '@/lib/content';
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://chicagocommercialcleaner.com/blog/" },
   title: 'Blog | Chicago Commercial Cleaner',
   description:
     'Expert tips on commercial cleaning, office maintenance, and facility management for Chicago businesses.',
