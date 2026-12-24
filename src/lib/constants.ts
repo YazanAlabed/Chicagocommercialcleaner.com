@@ -37,6 +37,7 @@ export const SERVICE_AREAS = {
     'Wicker Park',
     'Hyde Park',
     'Lakeview',
+    'South Chicago',
   ],
   suburbs: [
     'Schaumburg',

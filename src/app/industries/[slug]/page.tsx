@@ -31,8 +31,10 @@ export async function generateMetadata({
 
   return {
     alternates: { canonical: `https://chicagocommercialcleaner.com/industries/${slug}/` },
-    title: `${industry.frontmatter.title} | Chicago Commercial Cleaner`,
-    description: industry.frontmatter.description,
+    title: `${industry.frontmatter.title} | Walkthrough Checklist`,
+    description: slug === 'restaurants'
+      ? 'Compare restaurant cleaning quotes in Chicago. Check dining rooms, restrooms, kitchen equipment and closing duties before the walkthrough.'
+      : industry.frontmatter.description,
   };
 }
 

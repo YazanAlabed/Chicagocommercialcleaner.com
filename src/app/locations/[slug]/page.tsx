@@ -45,7 +45,10 @@ export default async function LocationPage({ params }: LocationPageProps) {
   }
 
   const { frontmatter, content } = location;
-  const nearby = frontmatter.nearbyLocations || [];
+  const available = new Set((await getAllLocations()).map(({ slug }) => slug));
+  const nearby = (frontmatter.nearbyLocations || []).filter(
+    (area) => area !== slug && available.has(area)
+  );
 
   return (
     <>

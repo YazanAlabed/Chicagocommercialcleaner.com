@@ -608,7 +608,7 @@ export default function HomePage() {
               'Skokie', 'Downers Grove', 'Orland Park', 'Elk Grove Village',
             ].map((area, i, arr) => (
               <React.Fragment key={area}>
-                <Link href={`/locations/${area.toLowerCase().replace(/ /g, '-')}`} className="text-xs text-text-muted hover:text-primary transition-colors font-medium">
+                <Link href={`/locations/${area === 'The Loop' ? 'loop' : area.toLowerCase().replace(/ /g, '-')}`} className="text-xs text-text-muted hover:text-primary transition-colors font-medium">
                   {area}
                 </Link>
                 {i < arr.length - 1 && <span className="text-surface-border text-xs">·</span>}

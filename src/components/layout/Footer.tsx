@@ -78,11 +78,8 @@ export default function Footer() {
             © {currentYear} Chicago Commercial Cleaner
           </p>
           <div className="flex gap-6">
-            <Link href="/privacy-policy" className="text-xs text-gray-400 hover:text-gray-600 transition-colors">
-              Privacy
-            </Link>
-            <Link href="/terms-of-service" className="text-xs text-gray-400 hover:text-gray-600 transition-colors">
-              Terms
+            <Link href="/contact/" className="text-xs text-gray-600 hover:text-gray-800 transition-colors">
+              Ask about privacy and terms
             </Link>
           </div>
         </div>
